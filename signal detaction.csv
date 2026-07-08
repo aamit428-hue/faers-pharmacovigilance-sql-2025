@@ -1,0 +1,101 @@
+drug_name,adverse_reaction,report_count,death_count
+TYMLOS,Headache,1766,0
+TYMLOS,Nausea,1374,0
+TYMLOS,Product dose omission issue,1244,0
+TYMLOS,Dizziness,1183,0
+TYMLOS,Fatigue,1015,0
+TYMLOS,Palpitations,831,0
+TYMLOS,Heart rate increased,777,0
+TYMLOS,Product quality issue,690,0
+TYMLOS,Arthralgia,642,0
+TYMLOS,Back pain,597,0
+TYMLOS,Bone pain,538,0
+TYMLOS,Pain,510,0
+TYMLOS,Wrong technique in product usage process,488,0
+TYMLOS,Pain in extremity,419,0
+TYMLOS,Injection site bruising,417,0
+TYMLOS,Off label use,408,0
+TYMLOS,Injection site pain,333,0
+TYMLOS,Muscle spasms,313,0
+TYMLOS,Vomiting,311,0
+TYMLOS,Myalgia,294,0
+TYMLOS,Feeling abnormal,259,0
+TYMLOS,Illness,232,0
+TYMLOS,Insomnia,228,0
+TYMLOS,Asthenia,225,0
+TYMLOS,Malaise,220,0
+TYMLOS,Abdominal pain upper,220,0
+TYMLOS,Alopecia,220,0
+TYMLOS,Diarrhoea,219,0
+KESIMPTA,Headache,219,0
+INFLIXIMAB,Off label use,217,9
+TYMLOS,Abdominal discomfort,214,0
+TYMLOS,Product storage error,205,0
+KESIMPTA,Chills,203,0
+KESIMPTA,Fatigue,202,0
+TYMLOS,Weight increased,194,0
+INFLIXIMAB,Condition aggravated,190,0
+INFLIXIMAB,Intentional product use issue,186,4
+KESIMPTA,Pyrexia,177,0
+TYMLOS,Constipation,165,0
+TYMLOS,Blood pressure increased,163,0
+TYMLOS,Vertigo,163,0
+TYMLOS,Pruritus,161,0
+TYMLOS,Rash,159,0
+TYMLOS,Injection site erythema,152,0
+TYMLOS,Migraine,150,0
+KESIMPTA,Pain,150,0
+TYMLOS,Adverse event,148,0
+TYMLOS,Decreased appetite,146,0
+TYMLOS,Injection site haemorrhage,142,0
+TYMLOS,Flushing,141,0
+KESIMPTA,Influenza like illness,139,0
+OXYCONTIN,Drug dependence,138,38
+TYMLOS,Anxiety,135,0
+INFLIXIMAB,Overdose,135,2
+TYMLOS,Needle issue,132,0
+TYMLOS,Abdominal pain,131,0
+TYMLOS,Contusion,129,0
+INFLIXIMAB,Arthralgia,127,0
+TYMLOS,Dyspnoea,126,0
+TYMLOS,Tremor,124,0
+TYMLOS,Chest pain,122,0
+TYMLOS,Condition aggravated,120,0
+TYMLOS,Peripheral swelling,115,0
+TYMLOS,Weight decreased,115,0
+TYMLOS,Muscular weakness,115,0
+TYMLOS,Neck pain,112,0
+TYMLOS,Injection site pruritus,111,0
+TYMLOS,Abdominal distension,108,0
+TYMLOS,Blood pressure decreased,107,0
+TYMLOS,Product dose omission in error,107,0
+TYMLOS,Fall,106,0
+TYMLOS,Pollakiuria,105,0
+PARAGARD T 380A,Complication of device removal,103,0
+TYMLOS,Product use issue,103,0
+TYMLOS,Tachycardia,103,0
+PARAGARD T 380A,Device breakage,102,0
+TYMLOS,Memory impairment,101,0
+TYMLOS,Blood calcium increased,100,0
+TYMLOS,Product administered at inappropriate site,100,0
+TYMLOS,Sensory disturbance,99,0
+QINLOCK,Death,99,112
+TYMLOS,Joint swelling,98,0
+INFLIXIMAB,Inappropriate schedule of product administration,98,0
+TYMLOS,Hypertension,96,0
+TYMLOS,Chest discomfort,95,0
+TYMLOS,Somnolence,92,0
+TYMLOS,Hypersensitivity,92,0
+RISPERDAL,Gynaecomastia,92,0
+TYMLOS,Paraesthesia,90,0
+TYMLOS,Gait disturbance,90,0
+TYMLOS,Erythema,90,0
+KESIMPTA,Nausea,88,0
+TYMLOS,Pain in jaw,88,0
+TYMLOS,Hypotension,87,0
+TYMLOS,Chills,86,0
+TYMLOS,Balance disorder,85,0
+TYMLOS,Intentional dose omission,84,0
+PARAGARD T 380A,Foreign body in reproductive tract,83,0
+RISPERDAL,Emotional disorder,79,0
+TYMLOS,Injection site reaction,79,0
